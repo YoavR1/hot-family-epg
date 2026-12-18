@@ -1,41 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="tvteam_epg.py" generator-info-url="https://epg.team/3.1.xml"><channel id="TVTeamHotCinemaFamily.il"><display-name>HOT Cinema Family HD IL</display-name></channel><channel id="TVTeamHotSenior.il"><display-name>HOT Senior</display-name></channel><channel id="TVTeamHotBuzz.il"><display-name>HOT Buzz</display-name></channel><channel id="TVTeamCellcomIsrael.il"><display-name>Cellcom Israel</display-name></channel><channel id="TVTeamArutzHagiborim.il"><display-name>Arutz Hagiborim</display-name></channel><channel id="TVTeamArutzPeshaAmiti.il"><display-name>Arutz Pesha Amiti (True Crime)</display-name></channel><programme channel="TVTeamArutzHagiborim.il" start="20261211130000 +0000" stop="20261211140000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261211140000 +0000" stop="20261211150000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261211150000 +0000" stop="20261211160000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261211160000 +0000" stop="20261211170000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261211170000 +0000" stop="20261211180000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261211180000 +0000" stop="20261211190000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261211190000 +0000" stop="20261211200000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261211200000 +0000" stop="20261211210000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261211210000 +0000" stop="20261211220000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261211220000 +0000" stop="20261211230000 +0000">
+<tv generator-info-name="tvteam_epg.py" generator-info-url="https://epg.team/3.1.xml"><channel id="TVTeamHotCinemaFamily.il"><display-name>HOT Cinema Family HD IL</display-name></channel><channel id="TVTeamHotSenior.il"><display-name>HOT Senior</display-name></channel><channel id="TVTeamHotBuzz.il"><display-name>HOT Buzz</display-name></channel><channel id="TVTeamCellcomIsrael.il"><display-name>Cellcom Israel</display-name></channel><channel id="TVTeamArutzHagiborim.il"><display-name>Arutz Hagiborim</display-name></channel><channel id="TVTeamArutzPeshaAmiti.il"><display-name>Arutz Pesha Amiti (True Crime)</display-name></channel><programme channel="TVTeamArutzHagiborim.il" start="20261211220000 +0000" stop="20261211230000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
@@ -387,39 +351,35 @@
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261211130000 +0000" stop="20261211140000 +0000">
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215140000 +0000" stop="20261215150000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261211140000 +0000" stop="20261211150000 +0000">
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215150000 +0000" stop="20261215160000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261211150000 +0000" stop="20261211160000 +0000">
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215160000 +0000" stop="20261215170000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261211160000 +0000" stop="20261211170000 +0000">
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215170000 +0000" stop="20261215180000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261211170000 +0000" stop="20261211180000 +0000">
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215180000 +0000" stop="20261215190000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261211180000 +0000" stop="20261211190000 +0000">
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215190000 +0000" stop="20261215200000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261211190000 +0000" stop="20261211200000 +0000">
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215200000 +0000" stop="20261215210000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261211200000 +0000" stop="20261211210000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261211210000 +0000" stop="20261211220000 +0000">
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215210000 +0000" stop="20261215220000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
@@ -775,37 +735,37 @@
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261211120900 +0000" stop="20261211133200 +0000">
-  <title>השוטר אזולאי</title>
-  <desc>השוטר אזולאי כבר 20 שנה במשטרה, ונראה שלא יתקדם לעולם. טוב לבו אינו מסייע לו. כדי להחזיק במשרתו, עוזרים לו חבריו מהעולם התחתון. עם: שייקה אופיר, יוסף שילוח, זהרירה חריפאי. 1971. כ' עב'.</desc>
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215140000 +0000" stop="20261215150000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261211133200 +0000" stop="20261211152500 +0000">
-  <title>טיפת מזל</title>
-  <desc>זאב רווח וזהבה בן מככבים במלודרמה סוחטת דמעות, אודות אב וביתו המתגברים ביחד על התלאות שהעולם מציב להם. בימוי: זאב רווח. 1992 כ' עב'.</desc>
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215150000 +0000" stop="20261215160000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261211152500 +0000" stop="20261211172800 +0000">
-  <title>קזבלן</title>
-  <desc>צעיר שמנהיג חבורה שמשליטה טרור על השכונה, מתאהב ברחל, אך הוריה עומדים ביניהם. יאנוש, מאוהב גם הוא ברחל, מנסה להפליל את קזבלן במטרה לזכות בה. עם יהורם גאון, אפרת לביא, במאי מנחם גולן, ישראל 1973</desc>
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215160000 +0000" stop="20261215170000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261211172800 +0000" stop="20261211184900 +0000">
-  <title>אלכס חולה אהבה</title>
-  <desc>קומדיית הבורקס שהפכה לקאלט, עם אלכס, פישנזון, לולה, מימי וכמובן פארוק האחד והיחיד. אלכס מתאהב בבת כיתתו היפה, אך אז נכנסת לחייו קרובת משפחה שעלתה לארץ. עם: איתן אנשל, יוסף שילוח. במאי: בועז דוידזון.</desc>
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215170000 +0000" stop="20261215180000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261211184900 +0000" stop="20261211191400 +0000">
-  <title>מאחורי הקלעים - הבדחן</title>
-  <desc>הצצה אל מאחורי הקלעים של הסרט הבדחן, הכוללת ראיונות עם היוצרים והשחקנים, רגעים מסט הצילומים וסיפורים על תהליך היצירה. מביקורו בפסטיבל טרייבקה ועד לשיתוף הפעולה בין הבמאי גידי דר לשחקן שולי רנד.</desc>
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215180000 +0000" stop="20261215190000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261211191400 +0000" stop="20261211204000 +0000">
-  <title>לשחרר את שולי</title>
-  <desc>שובר הקופות ההיסטרי! קומדייה על שלושה חברים מזדקנים (שלישיית 'מה קשור') שיוצאים להרפתקה סוחפת בקולומביה כדי לאתר את שולי, בנו של אחד מהם, שנחטף במהלך טיול. עם לירון וויסמן במאי: בכר. 2021. כת' עב'.</desc>
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215190000 +0000" stop="20261215200000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261211204000 +0000" stop="20261211205700 +0000">
-  <title>מאחורי הקלעים - פנתר כפול</title>
-  <desc>הצצה בלעדית לראיונות עם היוצרים והשחקנים של הסרט "פנתר כפול" - דרמת פשע המבוססת על סיפור אמיתי, והמחאה החברתית שטלטלה את מדינת ישראל בשנות ה-70 ושינתה את פניה לעד.</desc>
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215200000 +0000" stop="20261215210000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261211205700 +0000" stop="20261211222800 +0000">
-  <title>חומוס פול טריילר</title>
-  <desc>קומדיית פשע. הייטקיסט שעומד להתחתן מנסה לברוח מצילו של אביו המאפיונר, ונאלץ לשתף פעולה עם כמה דמויות מפוקפקות.ישראל, 2022. *הסרט עלול להכיל סצינות העשויות, בהקשרים אקטואליים, להיתפש כפוגעניות* כ' עב'.</desc>
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215210000 +0000" stop="20261215220000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
 </programme><programme channel="TVTeamCellcomIsrael.il" start="20261211222800 +0000" stop="20261211235300 +0000">
   <title>מציצים</title>
@@ -1095,41 +1055,29 @@
   <title>עץ הדומים תפוס</title>
   <desc>עפ"י ספרה האוטוביוגרפי של גילה אלמגור. ישראל 1950,כפר לילדים ישראלים ולילדים ששרדו את השואה. זוכה 3 פרסי אופיר. עם: קאיפו כהן, גילה אלמגור. במאי: אלי כהן, 1995. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219131600 +0000" stop="20261219134900 +0000">
-  <title>העולם מצחיק אז צוחקים - פרק 9</title>
-  <desc>תכנית מערכונים ושירים של הגשש החיוור מכל שנות פעילותם. והפעם: פסטיבל שירי דיכאון, מעוז כור ישועתי ומערכונים ושירים נוספים. כ' עב'.</desc>
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215143300 +0000" stop="20261215164100 +0000">
+  <title>מבצע יונתן</title>
+  <desc>דרמת פעולה שהייתה מועמדת לאוסקר. הסיפור המיתולוגי על שחרור חטופי מטוס "אייר פראנס", שנחטף על-ידי אנשי אש"ף והונחת באנטבה. עם: אסי דיין, יהורם גאון. בימוי: מנחם גולן (ישראל, 1977). כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219134900 +0000" stop="20261219151500 +0000">
-  <title>אבו אל בנאת</title>
-  <desc>שבתאי אלפנדרי, אב לתשע בנות, מייחל לבן. הוא נועץ במכשף לשם הסרת הקללה. הוא משיא את בתו הבכורה לעוזרו בתקווה שייוולד בן זכר במשפחה, אך נולדת עוד בת. עם: שייקה אופיר, מיכל בת אדם. בימוי: משה מזרחי. 1973</desc>
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215164100 +0000" stop="20261215171300 +0000">
+  <title>שובר קופות 2026 - פרק 3</title>
+  <desc>המגזין שסוקר את כל מה שמתרחש עכשיו בעולם הקולנוע הישראלי. סרטים חדשים, בכורות נוצצות מפגשים מרתקים עם השחקנים והבמאים החמים. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219151500 +0000" stop="20261219152900 +0000">
-  <title>מאחורי הקלעים - תמונות יפואיות 2</title>
-  <desc>אחרי הצלחת הסרט הראשון, הג'מעה של יפו חוזרת והיא באה לעשות בלאגן ושמח גם יחד! מאחורי הקלעים של הסרט "תמונות יפואיות 2" קבלו הצצה לסט הצילומים, ראיונות עם היוצרים וכמובן עם הג'מעה האהובה של יפו. כ' עב'</desc>
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215171300 +0000" stop="20261215184500 +0000">
+  <title>פלאפל אטומי</title>
+  <desc>שתי נערות מתבגרות מעיירות כור בישראל ואיראן, קושרות קשר חברותי דרך האינטרנט ויוצאות לקרב טכנולוגי במטרה למנוע שואה גרעינית. עם: מלי לוי, שי אביבי. בימוי: דרור שאול, 2015 כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219152900 +0000" stop="20261219170600 +0000">
-  <title>ישמח חתני</title>
-  <desc>קהילה ירושלמית לווה המתפרקת בעקבות מפגש עם רב צעיר וכריזמטי. בעוד הגברים נסחפים אחריו, יוצאות הנשים למאבק על מקומן. עם: אוולין הגואל, אורנה בנאי, אביב אלוש. בימוי: אמיל בן שמעון, 2016. כ' עב'.</desc>
-  <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219170600 +0000" stop="20261219184000 +0000">
-  <title>בחורים טובים</title>
-  <desc>כשמוטי ברנשטיין, עילוי הישיבה, מגיע לגיל הנכון מחפשים לו את השידוך הכי טוב בעולם החרדי. רק שהאישה שהוא רוצה לא מתאימה. עולמו מתערער והוא נאלץ לנקוט בצעד קיצוני כדי להצליח להתחתן. עם מאור שוויצר.</desc>
-  <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219184000 +0000" stop="20261219190400 +0000">
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215184500 +0000" stop="20261215190900 +0000">
   <title>מאחורי הקלעים - הבדחן</title>
   <desc>הצצה אל מאחורי הקלעים של הסרט הבדחן, הכוללת ראיונות עם היוצרים והשחקנים, רגעים מסט הצילומים וסיפורים על תהליך היצירה. מביקורו בפסטיבל טרייבקה ועד לשיתוף הפעולה בין הבמאי גידי דר לשחקן שולי רנד.</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219190400 +0000" stop="20261219202500 +0000">
-  <title>חתונה מנייר</title>
-  <desc>בעיירה מדברית קטנה, חגית, צעירה עם לקות שכלית קלה, עובדת במפעל וחלומה הגדול ביותר הוא להתחתן. עם: רועי אסף, מורן רוזנבלט, אסי לוי. בימוי: ניצן גלעדי, 2015 כ' עב'.</desc>
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215190900 +0000" stop="20261215204600 +0000">
+  <title>אהבה קולומביאנית</title>
+  <desc>טלי זורקת את אורי מהבית. הוא מבין שהוא עומד לאבד את אהבת חייו ומציע לה נישואין. עם: מילי אביטל, אסי כהן, עינת ויצמן, מריאנו אידלמן, ניר לוי. בימוי: שי כנות ורשף לוי, 2004 כ' עב'. ש.ח.</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219202500 +0000" stop="20261219204200 +0000">
-  <title>מאחורי הקלעים - פנתר כפול</title>
-  <desc>הצצה בלעדית לראיונות עם היוצרים והשחקנים של הסרט "פנתר כפול" - דרמת פשע המבוססת על סיפור אמיתי, והמחאה החברתית שטלטלה את מדינת ישראל בשנות ה-70 ושינתה את פניה לעד.</desc>
-  <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219204200 +0000" stop="20261219222900 +0000">
-  <title>7 ברכות</title>
-  <desc>מארי היתה בת שנתיים כשאמה ברוכת הילדים נתנה אותה לאחותה העקרה, מנהג נפוץ באותם ימים במרוקו. ארבעים שנה מאוחר יותר, בישראל של שנות ה-90, מארי שבה מצרפת אחרי נתק ארוך כדי להתחתן עם בחיר ליבה, מובלת לחופ</desc>
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215204600 +0000" stop="20261215222100 +0000">
+  <title>ליידי טיטי</title>
+  <desc>וורקו הוא מוזיקאי כושל בן 27 ממוצא אתיופי שמסתבך עם השוק האפור. הוא בורח אל בית שמש בה גדל, ומוצא עבודה במתנ"ס הקהילתי בתור בחורה חצופה העונה לשם טיטי. עם:צביקה היזקיאס. בימוי:אסתי עלמו וקסלר, כ' עב'.</desc>
   <category />
 </programme><programme channel="TVTeamCellcomIsrael.il" start="20261219222900 +0000" stop="20261220002700 +0000">
   <title>הטבעת</title>
@@ -1474,110 +1422,6 @@
 </programme><programme channel="TVTeamCellcomIsrael.il" start="20261224202200 +0000" stop="20261224215000 +0000">
   <title>בשורות טובות</title>
   <desc>לירן וטלי, זוג בשנות השלושים לחייהם, החולמים להביא יחד ילד לעולם, מתבשרים שיצטרכו לעבור טיפולי פוריות. מה שנראה בתחילה פשוט, הופך למורכב מאד. עם: רועי אסף, נלי תגר. בימוי: ארז תדמור, 2019 כ' עב'.</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211130500 +0000" stop="20261211133000 +0000">
-  <title>אינאזומה 11 גו אבני כרונו</title>
-  <desc>מצויר. הקבוצה נוסעת לעתיד, כדי להשיג את הספר החשוב משנתו של המסטר, שיעזור להם להפוך לקבוצה חזקה יותר. ד' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211133000 +0000" stop="20261211135000 +0000">
-  <title>פוקימון אופקים 3</title>
-  <desc>קרב עם איונו עלול להיות בדיוק מה שדוט צריכה כדי לקבל חזרה את הבטחון שלה. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211135000 +0000" stop="20261211141000 +0000">
-  <title>פוקימון אופקים 3</title>
-  <desc>רוי ואולט מתמודדים מול רייקווייזה השחור בקרב גורלי. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211141000 +0000" stop="20261211143000 +0000">
-  <title>פוקימון אופקים 3</title>
-  <desc>כשליקו וחבריה מתכוננים לאסוף שמונה עשר סוגי טרא, האמבר מאתגר את החוקרים לקרב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211143000 +0000" stop="20261211144500 +0000">
-  <title>קפטן ג'ים</title>
-  <desc>סיריל רואה שחורות כשג'ים משכיר את המגירה שמעל שלו. ג'ים מחליט להשכיר את המגירה שמעל למגירה של סיריל, והאנשובי לא מרוצה בכלל. במיוחד כשהוא מגלה שלינדה מתכננת להשתלט על השולחן יחד עם ארגון הקונכיות. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211144500 +0000" stop="20261211145500 +0000">
-  <title>קפטן ג'ים</title>
-  <desc>ג'ים נהיה המנטור של בוני. כשהוא רואה שבוני מתקשה, ג'ים מחליט להיות המנטור שלה, למרות שהם אויבים. בוני לא מקבלת את ההדרכה בשמחה. למעשה היא מתחרפנת, בעוד שהיא מרגישה מושפלת על ידי ג'ים. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211145500 +0000" stop="20261211151000 +0000">
-  <title>קפטן ג'ים</title>
-  <desc>כשהוא על הקצה, סיריל מתחיל לדמיין שהוא פיה קטנה. בגלל שהוא עושה כל דבר על הצוללת, סיריל נשבר. הוא מתחיל לחשוב שהוא פיה קטנה שפותרת את הבעיות של כולם בעזרת קסם, אפילו במחיר של סיכון עצמי. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211151000 +0000" stop="20261211153000 +0000">
-  <title>מועדון ווינX הקסם חוזר</title>
-  <desc>מוזה נלחצת לקראת מופע הבכורה הגדול שלה ובנות הווינקס עוזרות לה להתכונן אליו, אלא שווקסיוס והטריקס שוב מנסים לגנוב את כוח אש הדרקון של בלום, והפעם בדרכים שטניות יותר מתמיד. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211153000 +0000" stop="20261211155500 +0000">
-  <title>מועדון ווינX הקסם חוזר</title>
-  <desc>בשיעור של פלדיום נערך מבחן משמעותי בתוך חדר ההדמיה הקסומה, שבו אמורים לצאת הפחדים העמוקים ביותר של כל מי שנכנס לתוכו. וקסיוס מחבל בתוכניות של הפיות כדי להשיג את האש של בלום. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211155500 +0000" stop="20261211162000 +0000">
-  <title>מועדון ווינX הקסם חוזר</title>
-  <desc>סטלה יוצאת לדייט עם נסיך בשם לוק, אותו היא פגשה באינטרנט. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211162000 +0000" stop="20261211163500 +0000">
-  <title>הרפתקאות קארלי</title>
-  <desc>לאחר שהגיעה לבלות את חופשת הקיץ עם אבא לה, קרלי מגלה שהוא נעלם, ושהותיר מאחוריו רק את היומן שלו. היא פוגשת את בובי, נער שהגיע באותו הזמן, והם מיד מתנגחים. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211163500 +0000" stop="20261211164500 +0000">
-  <title>הרפתקאות קארלי</title>
-  <desc>קארלי יוצאת לארמון התת קרקעי לחפש את אביה, אבל היא לא מוצאת את הכניסה. היא מחפשת רמזים ביומן של אביה. בובי מגיע לחפש את אחיו. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211164500 +0000" stop="20261211170000 +0000">
-  <title>הרפתקאות קארלי</title>
-  <desc>קארלי ובובי הולכים בעקבותיהם של זאג וטוני בין מלכודות בארמון התת קרקעי. הם מתחמקים ממתקפות ומחפשים את היציאה. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211170000 +0000" stop="20261211172000 +0000">
-  <title>אינאזומה 11</title>
-  <desc>מצויר. 35. אפסילון תוקפים ממש כשכולם חושבים שכדור הארץ ניצל, תיכון אליוס תוקפים פעם נוספת בעזרת קבוצת אפסילון. החבר'ה האלה רציניים והם מנצחים תיכון חדש, קלויסטר דיויניטי. ד' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211172000 +0000" stop="20261211174000 +0000">
-  <title>אינאזומה 11</title>
-  <desc>מצויר. 36. הכוח החבוי אחרי התבוסה של תיכון קלויסטר דיוינטי, ריימון מגיעים לעזרה, יחד עם סקוטי, השחקן החדש שהם גייסו בזכות סיליה. האם סקוטי יעזור להם במה שמצפה להם? ד' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211174000 +0000" stop="20261211180500 +0000">
-  <title>אינאזומה 11</title>
-  <desc>מצויר. 37. אקדמיית רויאל קמה לתחייה, חלק א' ריימון יצטרכו את כל העזרה שיוכלו לקבל, כי ריי דארק חוזר לאזור בצוללת מוזרה. הוא הצליח להקים מחדש את קבוצת רויאל, יחד עם חברים ותיקים של ג'וד. ד' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211180500 +0000" stop="20261211183000 +0000">
-  <title>גאליס 2</title>
-  <desc>פרק 67 טלי ועיליי מגלים היכן מירון מסתתר, נטלי מייעצת לאלכס איך להוציא את הקוד למחשב מיולי. אלכס יוזם מסיבה במחנה ונינה חושדת במניעיו. יונתן מפציר בדני וברק לצאת יחד לחיפושים אחרי אמיליה גריי. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211183000 +0000" stop="20261211190000 +0000">
-  <title>גאליס 2</title>
-  <desc>דרמה. פרק 68 אמיליה גריי מספרת ליונתן על ההיסטוריה המשותפת שלה ושל רות אמא של יונתן. התכנית של אלכס לקבלת הקוד נכנסת לפעולה בזמן מסיבת פתיחת המחנה. דורי ודפני מתקרבים והוגו מאושר. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211190000 +0000" stop="20261211192500 +0000">
-  <title>אלישע</title>
-  <desc>ילדים. 15. אלישע בלש פרטי אלישע יוצא לחקור את הפרשיה שמסעירה את כל בית הספר - מי הוא גנב הסנדוויצ'ים המסתורי? בפרשיה הזאת כולם חשודים, ואף אחד לא פטור מחקירה! כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211192500 +0000" stop="20261211195000 +0000">
-  <title>אלישע - 16. ועד נמ''ל</title>
-  <desc>אלישע עושה הסכם מפוקפק עם הילד החזק בבית הספר, כדי להתמנות ליושב ראש ועדת ביקור חולים ולהפסיד כמה שיותר שיעורים. בקפיטריה, מנצורה מגלה שהריח שנדבק לזכאי הקטן מושך אליו ילדים מורעבים. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211195000 +0000" stop="20261211201500 +0000">
-  <title>האי 2</title>
-  <desc>עונה חדשה! 56. אשליה העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה מטורפת המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211201500 +0000" stop="20261211204000 +0000">
-  <title>האי 2</title>
-  <desc>עונה חדשה! 57. משהו לאכול העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה מטורפת המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211204000 +0000" stop="20261211211000 +0000">
-  <title>או בוי</title>
-  <desc>עלמה וזוהר רבות. ג'וני מתעמת עם בן. עשרות מצלמות מותקנות בווילה של אובוי לקראת 48 השעות של ''אובוי החיים האמיתיים''. סנדי מבקרת בלשכתה של ברטה לוין. השידור מהוילה יוצא לדרך. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211211000 +0000" stop="20261211213500 +0000">
-  <title>או בוי</title>
-  <desc>מייקל חוגג לקראת מה שצפוי מחר במשדר ופוגש את אברי. הבנים מצלמים בשידור חי קליפ ויראלי בסלון. הבנים משחקים בחצר אמת או חובה מול המצלמות. אברי מחליט להתוודות בפני זוהר. עדן מאוד מאוד מוטרדת. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211213500 +0000" stop="20261211220000 +0000">
-  <title>הפיג'מות 4</title>
-  <desc>77. צמחוני נגד מנדלבאום, ג' העימות בין גרי לצמחוני ממשיך, והיום צמחוני הוא ראש מחלקת הגבייה בעירייה. רק המשטרה תעזור לגרי במלחמתו בבירוקרטיה המנוולת. עם ניר רון. שבת אחה''צ ליווי שפת הסימנים. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261211220000 +0000" stop="20261211222500 +0000">
-  <title>הפיג'מות 4 - 78. שם קוד ''מוסטש''</title>
-  <desc>78. שם קוד מוסטש המוסד רוצה את אילן, ועודד רוצה להיות ג'יימס בונד. גרי רוצה להתקין מצלמות אבטחה. ומי רוצה לעשות למי ''שם קוד מוסטש''? כ' עב. (שח)</desc>
   <category />
 </programme><programme channel="TVTeamHotBuzz.il" start="20261211222500 +0000" stop="20261211225000 +0000">
   <title>דיג'ימון רוחות דיגיטליות</title>
@@ -2659,105 +2503,97 @@
   <title>פוקימון אופקים 3</title>
   <desc>ליקו וחבריה חייבים למצוא דרך להלחם בליבת הלאקוויום שהולכת ומתחזקת. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219130500 +0000" stop="20261219133000 +0000">
-  <title>פוקימון אופקים 3</title>
-  <desc>חברי בולמי הוולט העולים מתמודדים מול ספינל וליבת הלאקוויום בקרב סופי. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219133000 +0000" stop="20261219134500 +0000">
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215132000 +0000" stop="20261215133500 +0000">
   <title>הרפתקאות קארלי - 8. איש הזאב מופיע</title>
-  <desc>בובי חושש שאיש הזאב יאכל אותם ומנסה לברוח אבל קארלי משכנעת אותו שהם זקוקים לאיש הזאב כדי למצוא את טוני וזאג. הם מניחים מלכודות, שומרים על מרחק, אבל כוונותיו של איש הזאב מפתיעות אותם. (שח)</desc>
+  <desc>בובי חושש שאיש הזאב יאכל אותם ומנסה לברוח אבל קארלי משכנעת אותו שהם זקוקים לאיש הזאב כדי למצוא את טוני וזאג. הם מניחים מלכודות, שומרים על מרחק, אבל כוונותיו של איש הזאב מפתיעות אותם.</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219134500 +0000" stop="20261219135500 +0000">
-  <title>הרפתקאות קארלי</title>
-  <desc>הגור הקטן מספר לקארלי ובובי איך הוא השתנה לראשונה, וחושף שפגש את זאג. שלושתם מחליטים להמשיך במסע שלהם יחד. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219135500 +0000" stop="20261219141000 +0000">
-  <title>הרפתקאות קארלי</title>
-  <desc>השלישייה החדשה אוספת אספקה למסע הארוך שעומד בפניהם. קארלי חושדת שדילן רודף אחרי אבא שלה ובובי שולח את מורגן לרגל אחריו. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219141000 +0000" stop="20261219143500 +0000">
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215133500 +0000" stop="20261215140000 +0000">
   <title>מועדון ווינX הקסם חוזר</title>
   <desc>ההורים של בלום עדיין נעדרים, הווינקס והמומחים יוצאים למשימת חילוץ אל המגדל המעונן. דמיאן עומד בפני בחירה קשה - האם לעזור לבלום או להמשיך לציית לוקסיוס? (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219143500 +0000" stop="20261219150000 +0000">
-  <title>מועדון ווינX הקסם חוזר</title>
-  <desc>חומת האש של טקנה, החלק באישיות שלה שגורם לה לא להרגיש רגשות, נפגע במהלך אימון במזרקה האדומה. היא, הווינקס והמומחים יוצאים לכוכב הבית שלה, זנית', כדי לתקן את חומת האש שלה. (שח)</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215140000 +0000" stop="20261215141000 +0000">
+  <title>פרפר שחור</title>
+  <desc>גמה מתקשה עם קסם היער שלה, ואליס מרוסקת אחרי שמתיחה אכזרית שמריה עשתה עם המוזיקה שלה יוצאת משליטה. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219150000 +0000" stop="20261219152000 +0000">
-  <title>מועדון ווינX הקסם חוזר</title>
-  <desc>בלום ממשיכה באימונים שלה עם המנהלת פרגונדה על מנת להתחזק ולהילחם בוקסיוס, אלא שוקסיוס מטיל מצור על אלפיה בעזרת כוחות אפלים שמוציאים את האופל מלבו של כל מי שמושפע ממנו. (שח)</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215141000 +0000" stop="20261215144000 +0000">
+  <title>הפיג'מות 4</title>
+  <desc>77. צמחוני נגד מנדלבאום, ג' העימות בין גרי לצמחוני ממשיך, והיום צמחוני הוא ראש מחלקת הגבייה בעירייה. רק המשטרה תעזור לגרי במלחמתו בבירוקרטיה המנוולת. עם ניר רון. שבת אחה''צ ליווי שפת הסימנים. כ' עב. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219152000 +0000" stop="20261219153500 +0000">
-  <title>קפטן ג'ים - 38. איך הכל התחיל</title>
-  <desc>הצוללת נפרצת על היום הראשון של ג'ים בתור קפטן. זה היום הראשון של ג'ים בתור הקפטן של הצוללת, וכבר היא נפרצה על ידי יצור ים מסתורי. (שח)</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215144000 +0000" stop="20261215150500 +0000">
+  <title>גאליס 3</title>
+  <desc>דרמה. פרק 94 ברק מאושר מהגעתה של דני לעיר האבודה בזמן שליעם שבור מהמידע שגילה על נטלי. יולי מציעה לליעם דרך ערמומית לגלות את האמת. יונתן מיואש מכך שלא מוצא דרך להיכנס לעיר האבודה. כ' עב. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219153500 +0000" stop="20261219154500 +0000">
-  <title>קפטן ג'ים</title>
-  <desc>ג'ים שולח את עצמו בדואר כדי להגיע לווגאס. ג'ים יוצא למשימת גישוש בווגאס, ושולח את עצמו בדואר בתוך חבילה. אבל המקום אליו הגיע לא דומה למה שחלם איך הוא יבשר את הדיווח לצוות בלי לשבור את ליבם? (שח)</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215150500 +0000" stop="20261215152500 +0000">
+  <title>פוקימון מסעות מאסטר</title>
+  <desc>הבקשה של גו להתקבל לצוות המחקר של פרויקט מיו אושרה! הוא ואש נוסעים אל הר קורונט במחוז סינו, שם חברת פרויקט מיו, דאניקה, מסבירה מה המשימה הראשונה של גו... לתפוס אלולאן נאינטיילס שתקועה על ההר! (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219154500 +0000" stop="20261219155500 +0000">
-  <title>קפטן ג'ים</title>
-  <desc>הצוות כולו נהיה מטומטם בבת אחת. מה הסיבה לכך? נראה שהצוות כולו נעשה טיפש בבת אחת. ג'ים וביאנקה חייבים למצוא מהר את הסיבה לטמטום הכללי הזה, בין השאר בגלל שגם הם מתחילים להתנהג מוזר. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219155500 +0000" stop="20261219161500 +0000">
-  <title>פוקימון 21 שמש וירח - הרפתקאות אולטרה</title>
-  <desc>אולטרה ביסט נוסף הגיע אל אלולה. שומרי אולטרה יוצאים למשימה ונתקלים שוב בואירן. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219161500 +0000" stop="20261219164000 +0000">
-  <title>פוקימון 21 שמש וירח - הרפתקאות אולטרה</title>
-  <desc>שומרי אולטרה יוצאים אל אתר הנופש חלום הפוקמונים, יחד עם פוקמוני הרכיבה שעזרו להם הרבה במשימות שלהם, כדי לתת להם לנוח. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219164000 +0000" stop="20261219170000 +0000">
-  <title>פוקימון 21 שמש וירח - הרפתקאות אולטרה</title>
-  <desc>כל המבוגרים באלולה מתנהגים מוזר. שומרי אולטרה יוצאים לחקור את העניין. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219170000 +0000" stop="20261219172000 +0000">
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215152500 +0000" stop="20261215155000 +0000">
   <title>אינאזומה 11</title>
   <desc>מצויר. 43. חדשות לא צפויות מגיעות, ומארק שומע שעוד מחברת של סבא שלו נמצאת בפוקוקה, שם מארק פוגש בחבר הותיק של סבא שלו, שמספר לו סיפורים מעניינים על הסבא, ונותן לו מחברת ששמר עליה כל השנים האלה. ד' עב. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219172000 +0000" stop="20261219174000 +0000">
-  <title>אינאזומה 11</title>
-  <desc>מצויר. 44. משחק ידידותי נערך בין ריימון ובין קבוצת פוקסשור, והופך בעצם למשחק בין שני השוערים. גם מארק וגם דארן משוויצים במהלכים שלהם, ומנסים ללמוד מהלכים חדשים בזמן שסערה מתקרבת אליהם. ד' עב. (שח)</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215155000 +0000" stop="20261215160000 +0000">
+  <title>קפטן ג'ים - 38. איך הכל התחיל</title>
+  <desc>הצוללת נפרצת על היום הראשון של ג'ים בתור קפטן. זה היום הראשון של ג'ים בתור הקפטן של הצוללת, וכבר היא נפרצה על ידי יצור ים מסתורי. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219174000 +0000" stop="20261219180500 +0000">
-  <title>אינאזומה 11</title>
-  <desc>ממש ברגע שבו ריימון מרגישים בטוחים בעצמם, הם מקבלים קריאת השכמה כשהם חוטפים סטירה רצינית מקסביאר וקבוצת ג'נסיס שלו. הם מפסידים במשחק, והכי גרוע, הקבוצה עלולה להפסיד עוד משהו חוץ מהקרב על הכדור. ד' עב. (שח)</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215160000 +0000" stop="20261215162500 +0000">
+  <title>מועדון ווינX הקסם חוזר</title>
+  <desc>ההורים של בלום עדיין נעדרים, הווינקס והמומחים יוצאים למשימת חילוץ אל המגדל המעונן. דמיאן עומד בפני בחירה קשה - האם לעזור לבלום או להמשיך לציית לוקסיוס? (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219180500 +0000" stop="20261219183000 +0000">
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215162500 +0000" stop="20261215165000 +0000">
+  <title>מיה ואני 4</title>
+  <desc>ילדים. 23. לילה זוהר וקוצני. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215165000 +0000" stop="20261215170500 +0000">
+  <title>הרפתקאות קארלי - 8. איש הזאב מופיע</title>
+  <desc>בובי חושש שאיש הזאב יאכל אותם ומנסה לברוח אבל קארלי משכנעת אותו שהם זקוקים לאיש הזאב כדי למצוא את טוני וזאג. הם מניחים מלכודות, שומרים על מרחק, אבל כוונותיו של איש הזאב מפתיעות אותם. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215170500 +0000" stop="20261215172500 +0000">
+  <title>אינאזומה 11 גו אבני כרונו</title>
+  <desc>מצויר. תיכון ריימון והחברים החדשים מהעבר, מתאמנים קשה, אחרי שקיבלו אישור מנובונאגה להילחם בשמו, כדי לנצח את ביתא והשחקנים שלה, שמנסים להרוס את הכדורגל. ד' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215172500 +0000" stop="20261215174500 +0000">
+  <title>פוקימון 21 שמש וירח - הרפתקאות אולטרה</title>
+  <desc>אולטרה ביסט נוסף הגיע אל אלולה. שומרי אולטרה יוצאים למשימה ונתקלים שוב בואירן. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215174500 +0000" stop="20261215180000 +0000">
+  <title>קפטן ג'ים - 38. איך הכל התחיל</title>
+  <desc>הצוללת נפרצת על היום הראשון של ג'ים בתור קפטן. זה היום הראשון של ג'ים בתור הקפטן של הצוללת, וכבר היא נפרצה על ידי יצור ים מסתורי. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215180000 +0000" stop="20261215182500 +0000">
   <title>גאליס 2</title>
-  <desc>דרמה. פרק 83 יולי וליעם מתקשרים לשרון כדי לבשר לה שרועי עומד מאחורי התמונה המפלילה. בזמן שאלכס מקבל שיחת טלפון לא נעימה מאביו. משימת הגביעים בין הצוותים יוצאת לדרך. כ' עב. (שח)</desc>
+  <desc>דרמה. פרק 75 יונתן שבור מהגילוי ודני מנסה לעודד אותו, בעוד ארי מתכנן משימה סודית לכלל החניכים. יולי וליעם מגלים מידע חדש על התמונה המסתורית בזמן שעדי קובעת עם עילי שיעור ראשון. כ' עב. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219183000 +0000" stop="20261219185500 +0000">
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215182500 +0000" stop="20261215185500 +0000">
   <title>גאליס 2</title>
-  <desc>פרק 84 יונתן מתלבט האם לשתף את דני במידע החדש שגילה, בזמן שנטלי מתייעצת עם עיליי איך להתקדם בתכנית. אלכס מקבל שיחה לא נעימה מאביו בזמן שעדי מנסה להבין את ההתנהגות המוזרה של דורי בקשר לדפני. כ' עב. (שח)</desc>
+  <desc>דרמה. פרק 76 יולי וליעם מתעמתים עם נינה שמכחישה כל קשר לתמונה. אלכס ממשיך לחרחר את הריב אך חושש שהעניין הפך לגדול מידי. יונתן עומד לצידה של נינה ורב עם ליעם. כ' עב. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219185500 +0000" stop="20261219192000 +0000">
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215185500 +0000" stop="20261215191500 +0000">
+  <title>אלישע 2 - 23. מיצ''ב כפית</title>
+  <desc>ילדים. 23. מיצ''ב כפית אלישע ניצב מול אחד האתגרים הגדולים של השנה - מבחן המיצ''ב. אם ייכשל, יעוף מבית הספר ויפסיד את הירושה. כ' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215191500 +0000" stop="20261215194000 +0000">
   <title>אלישע 2</title>
-  <desc>31. עדי רץ למועצת תלמידים אלישע מנדב את עדי לרוץ לראש מועצת תלמידים כדי לעזור לו להתקרב לתמר. המרוץ לנשיאות מול רומי ושון שון, מוציא את עדי מדעתו ואלישע לא חושש שהוא ייצר מפלצת שיצאה משליטה. כ' עב. (שח)</desc>
+  <desc>ילדים. 24. הגיבור שלי אלישע ושון עושים עבודה על הגיבור שלהם, ולא מצליחים להגיע להסכמה מה זה גיבור אמיתי. לבית הספר מגיע תלמיד יפני, ורומי ותמר נאבקות על תשומת הלב שלו. כ' עב. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219192000 +0000" stop="20261219194500 +0000">
-  <title>אלישע 2 - 32. תנ''ך בפוקס</title>
-  <desc>ילדים. 32. תנ''ך בפוקס אלישע נדרש לשמור על זכאי הקטן, נציג בית הספר לחידון התנ''ך. כדור שפוגע בראשו של זכאי, גורם לו לאיבוד זיכרון ומכריח את אלישע להיות הנציג במקומו... הבעיה שאין לו מושג בתנ''ך. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219194500 +0000" stop="20261219201000 +0000">
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215194000 +0000" stop="20261215200500 +0000">
   <title>האי 2</title>
-  <desc>מתח. 72. לגונה, ג' העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה מטורפת המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
+  <desc>עונה חדשה! 64. אדם חופשי העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה מטורפת המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219201000 +0000" stop="20261219203500 +0000">
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215200500 +0000" stop="20261215203500 +0000">
   <title>האי 2</title>
-  <desc>מתח. 73. על חשבון הבית העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה מטורפת המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
+  <desc>עונה חדשה! 65. אזרחית מודאגת העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219203500 +0000" stop="20261219210500 +0000">
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215203500 +0000" stop="20261215210000 +0000">
   <title>או בוי</title>
-  <desc>פרק סיום העונה הראשונה! תעשיית הבידור מגיעה לעשות כבוד לג'וני בוי במופע היחיד שלו. זוהר ועלמה נרגשות לקראת השיחות הגורליות עם ג'וני ותום. (שח)</desc>
+  <desc>תום מציע לאסי להתגבר על הפחד ולהצטרף אליו לשיעור טיס עם אבא שלו. גפן מזמינה את עלמה לשיחה. תום מתוודה בפני אביו על רגשותיו לעלמה. אסי עובר מבחן אומץ. גפן מכריחה את בן לבצע שיחת טלפון. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219210500 +0000" stop="20261219214000 +0000">
-  <title>אובוי 2</title>
-  <desc>התגובות לגילוי לא מאחרות לבוא. ג?וני מקדיש שיר בהופעה. טל קוטלר מתלבטת מה לעשות. להקת אובוי מבלה במסיבה על ספינה. (שח)</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215210000 +0000" stop="20261215213000 +0000">
+  <title>או בוי</title>
+  <desc>תום הזועם מחפש את בן. עלמה כועסת על עדן וזהר. סנדי מחליטה לקחת את הבנות לנקות את הראש מחוץ לעיר. אסי מציע לבנים לערוך ביקור נוסף אצל מגדת העתידות מג'דרה. עלמה רוצה לשכוח את תום. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261219214000 +0000" stop="20261219220500 +0000">
-  <title>הפיג'מות 5</title>
-  <desc>קומי. 94. דיסאוריינטציה הפרק שבו חברי להקת הפיג'מות לא ילמדו אתכם איך באים ילדים לעולם או איך זוכים במיליון לירות שטרלינג. שחקנית אורחת הילה ערן. כ' עב. (שח)</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261215213000 +0000" stop="20261215215500 +0000">
+  <title>הפיג'מות 4</title>
+  <desc>קומי. 86. חלליות או לא להיות אילן וימית יוצאים לצלם מפורסמים. נתן ונג'י יוצאים לטורניר שש-בש וגרי לא מנסה להתחמק משפרה, הוא באמת נחטף על ידי חייזרים. עם עמוס שוב. כ' עב. (שח)</desc>
   <category />
 </programme><programme channel="TVTeamHotBuzz.il" start="20261219220500 +0000" stop="20261219223000 +0000">
   <title>הפיג'מות 5</title>
@@ -2778,26 +2614,6 @@
 </programme><programme channel="TVTeamHotBuzz.il" start="20261219234000 +0000" stop="20261220000500 +0000">
   <title>השמיניה 5</title>
   <desc>203. השקט שאחרי הסערה מבצע החילוץ הסתיים וכולם מנסים להסתגל לחיי השיגרה - אלא שדפיקות בדלת מפירות את השלווה, וחברי השמיניה נעצרים שוב ונלקחים למועצה. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261211123600 +0000" stop="20261211135900 +0000">
-  <title>אופסס! בול הגיע המבול - מדובב</title>
-  <desc>גרסת אנימציה לסיפור ''נוח והמבול''. לדייב ובנו, פיני, אסור להיכנס לתיבה, אך הם מצליחים להתגנב אליה וכשהם חושבים שהם בטוחים... מתחילות הצרות. דיבובאייל ליטוין. בימויטובי גנקל ושון מקורמק (גרמניה, 2015) (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261211135900 +0000" stop="20261211152100 +0000">
-  <title>אוגי והמקקים - מדובב</title>
-  <desc>מבוסס על סדרת האנימציה המצליחה. אוגי, חתול שמן, עצלן וכחול, חי בבית פרטי יחד עם 3 מקקים מפותחים ג'ואי, דידי ומארקי, ששמו לעצמם למטרה לשבש את חייו השקטים של אוגי. בימוי אוליבר ז'אן-מארי (צרפת, 2013). (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261211152100 +0000" stop="20261211164700 +0000">
-  <title>עצלן על הזמן - מדובב</title>
-  <desc>אנימציה. עצלנית צעירה ומשפחתה עוברים לעיר הגדולה ופותחים עסק של אוכל מהיר. העניין מסתבך כשהעסק שלהם מושך את תשומת לבה של צ'יטה ערמומית. קולות סיוון תם. בימוי ריקרד קוסו וטניה וינסנט (אוסטרליה, 2024) (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261211164700 +0000" stop="20261211181200 +0000">
-  <title>בובספוג הסרט מחפשים את מכנסמרובע- מדובב</title>
-  <desc>הספוג האהוב חוזר בהרפתקה חדשה. נואש להיות בחור בוגר, בובספוג יוצא להוכיח את אומץ ליבו למר קראבס ועוקב יחד עם פטריק אחר ההולנדי המעופף אל מעמקי הים. דיבוב דן שצברג. בימוי דרק דריימון (ארה''ב, 2025). (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261211181200 +0000" stop="20261211221200 +0000">
-  <title>שידורינו יתחדשו בקרוב</title>
-  <desc>שידורינו יתחדשו בקרוב.</desc>
   <category />
 </programme><programme channel="TVTeamHotCinemaFamily.il" start="20261211221200 +0000" stop="20261212021200 +0000">
   <title>שידורינו יתחדשו בקרוב</title>
@@ -3107,57 +2923,25 @@
   <title>לאו דה וינצ'י שודדי האוצר - מדובב</title>
   <desc>אנימציה, הרפתקאות. באיטליה של ימי הביניים לאו דה וינצי' הוא אומן צעיר הממציא מכונות מתוחכמות ומשתמש בהם יחד עם חברו למצוא אוצר חבוי. קולות עומר שטיינברג, עדי בר לב. בימוי סרג'ו מנפיו (איטליה, 2018). (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219131100 +0000" stop="20261219144000 +0000">
-  <title>טרולים - מדובב</title>
-  <desc>אנימציה. לאחר שהברגנים פולשים לעיר הטרולים, פופי, הטרולית הכי שמחה שאי פעם נולדה, ובראנץ' הזעפן יוצאים למסע להציל את חבריהם. דיבוב עינת אזולאי, לירון לב. בימוי וולט דורן ומייק מיטשל (ארה''ב, 2016). (שח)</desc>
+</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261215141800 +0000" stop="20261215153800 +0000">
+  <title>עולם המשאלות - מדובב</title>
+  <desc>כשחייו של נער צעיר מתהפכים וחלומותיו מתנפצים, מופיע יצור מסתורי, מצחיק ושובב מעולם אחר. הם יוצאים למסע מלא הרפתקאות בין דמיון למציאות. דיבוב איתמר שטורך, קובי ליקורמן. בימוי ינס מולר (פינלנד, 2025). (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219144000 +0000" stop="20261219161300 +0000">
-  <title>לאסי שובי הביתה - מדובב</title>
-  <desc>הרפתקאות. לאחר שאביו מאבד את עבודתו, פלוריאן נאלץ להיפרד מלאסי כלבתו האהובה. לאסי עוברת לבית אחר שם לא מטופלת כראוי, ובורחת כדי לחזור לפלוריאן. קולות גיא גולדברג. בימוי הנו אולדרדיסן (גרמניה, 2020) (שח)</desc>
+</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261215153800 +0000" stop="20261215170000 +0000">
+  <title>רקסי המלך - מדובב</title>
+  <desc>אנימציה. רקס, כלבה האהוב של מלכת אנגליה, הולך לאיבוד מחוץ לארמון. עד מהרה מוצא את עצמו במועדון קרב לכלבים, ויוצא למצוא את דרכו חזרה הביתה. דיבוב גילן שחף. בימוי בן סטסן, וינסנט קסטלוט (בלגיה, 2019). (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219161300 +0000" stop="20261219172800 +0000">
-  <title>הנסיכה איימי - מדובב</title>
-  <desc>אנימציה. חייה המושלמים של הנסיכה איימי נמצאים בסכנה, כאשר הדודנית הקנאית שלה מגיעה לביקור ומנסה להרוס את סיכוייה להפוך לנסיכה באופן רשמי. דיבוב מאיה לבני, מיה אלון. בימוי פייט דה רייקר (גרמניה 2019) (שח)</desc>
+</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261215170000 +0000" stop="20261215182100 +0000">
+  <title>אוגי והמקקים - מדובב</title>
+  <desc>מבוסס על סדרת האנימציה המצליחה. אוגי, חתול שמן, עצלן וכחול, חי בבית פרטי יחד עם 3 מקקים מפותחים ג'ואי, דידי ומארקי, ששמו לעצמם למטרה לשבש את חייו השקטים של אוגי. בימוי אוליבר ז'אן-מארי (צרפת, 2013). (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219172800 +0000" stop="20261219185600 +0000">
-  <title>קונג פו פנדה - מדובב</title>
-  <desc>ילדים. בסין חי דוב הפנדה העצלן בעולם. הוא עובד במסעדה וחולם על קונג פו. יום אחד הגורל הופך אותו ללוחם, וכעת עליו להילחם בנמר שלג אימתני. דיבובדביר בנדק. בימויג'ון סטיבנסון ומארק אוסבורן (ארה''ב 2008) (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219185600 +0000" stop="20261219225600 +0000">
+</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261215182100 +0000" stop="20261215222100 +0000">
   <title>שידורינו יתחדשו בקרוב</title>
   <desc>שידורינו יתחדשו בקרוב.</desc>
   <category />
 </programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219225600 +0000" stop="20261220025600 +0000">
   <title>שידורינו יתחדשו בקרוב</title>
   <desc>שידורינו יתחדשו בקרוב.</desc>
-  <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261211123100 +0000" stop="20261211140300 +0000">
-  <title>הגבעטרון בהבימה - מחווה ללהקות הצבאיות</title>
-  <desc>מופע סוחף, עם השירים שעברו מן הבסיסים אל הרדיו, הבמות והלב של כולנו. עם הגבעטרון, מירי אלוני, אבי טולדנו, אדר גולד, להקת שחקני "הבימה". מנחה: טל מוסרי. ניהול מוסיקלי ועיבודים: אילן גלבוע. כ' עב'.</desc>
-  <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261211140300 +0000" stop="20261211150700 +0000">
-  <title>אחד פלוס אחד - ענת עצמון</title>
-  <desc>אחד פלוס אחד משה בקר מארח את הכוכבת ענת עצמון. היא מצחיקה היא מרגשת היא שרה. ענת עצמון כמו שלא הכרתם. כ' עב'.</desc>
-  <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261211150700 +0000" stop="20261211171200 +0000">
-  <title>דפנה דקל - 40 שנות יצירה</title>
-  <desc>דפנה דקל מציינת 40 שנות יצירה במופע חגיגי ומרגש. עם להקת הנח"ל, רוני דלומי, דרור קרן, ענת עצמון, סיגל שחמון ועוד. בליווי סימפונט רעננה. עיבודים וניצוח : יהונתן פרלמן. במאי: אלון אופיר. כ' עב'.</desc>
-  <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261211171200 +0000" stop="20261211180000 +0000">
-  <title>יהורם גאון - ראיון לחג</title>
-  <desc>יהורם גאון בראיון חגיגי לכבוד חג החנוכה. גאון מספר על המשמעות המיוחדת של חג החנוכה בחייו החל מילדותו בירושלים, התבגרותו, והקריירה המוסיקלית שלו.</desc>
-  <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261211180000 +0000" stop="20261211180100 +0000">
-  <title>הדלקת נרות - חג החנוכה</title>
-  <desc>טקס חגיגי של הדלקת חנוכיה בהובלת יהורם גאון. כ' עב'.</desc>
-  <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261211180100 +0000" stop="20261211201200 +0000">
-  <title>נעם סמל חוגג 80</title>
-  <desc>תיאטרון "הבימה" מציינים את יום הולדתו ה-80 של נעם סמל. ליא קניג, שלמה ארצי, ציפי שביט, סנדרה שדה, מיקי גבריאלוב, טוביה צפיר, מירי אלוני, ששי קשת, דודו פישר ועוד. הנחייה: אודיה קורן וטל מוסרי. כ' עב'.</desc>
-  <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261211201200 +0000" stop="20261211212100 +0000">
-  <title>צא מזה - משירי מיקי גבריאלוב</title>
-  <desc>מופע משירי מיקי גבריאלוב ובהשתתפותו בהיכל התרבות מנשה. משתתפים: מיקי גבריאלוב, עדי רון, שירה גבריאלוב, חבורת הזמר צלילי מנשה, להקת צעירי אלונה. עיבודים והפקה מוזיקלית: עדי רון. כ' עב'.</desc>
   <category />
 </programme><programme channel="TVTeamHotSenior.il" start="20261211212100 +0000" stop="20261211232500 +0000">
   <title>50 שנה ללהקת שלום</title>
@@ -3435,33 +3219,29 @@
   <title>גבי ברלין חוגג 80</title>
   <desc>משה להב מארח במסגרת סדרת המופעים ״שירים מלווים את חיי״ את גבי ברלין החוגג 80 שנות בערב מיוחד עם סיפורים מהקריירה הארוכה של גבי והאורחים אושיק לוי, נורית הירש, אסתי כץ, ורמי דנוך. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261219130800 +0000" stop="20261219143100 +0000">
-  <title>שרים אסתר שמיר</title>
-  <desc>ערב הוקרה למוסיקאית, הזמרת והיוצרת אסתר שמיר מחלוצות הרוק הישראלי. משתתפים: מוני ארנון, דוד דאור, דפנה דקל, סי היימן, עדי כהן, גלי עטרי, מיקה קרני, דני רובס, אסתר ואפרים שמיר. מנחה: יואב גינאי. כ' עב'</desc>
+</programme><programme channel="TVTeamHotSenior.il" start="20261215134900 +0000" stop="20261215154600 +0000">
+  <title>הטיש הגדול בג'יפסי</title>
+  <desc>משה להב - "הטיש הגדול" מגיע לג'יפסי שילת עם מופע של שירה משותפת עם מיטב השירים של ארץ ישראל הישנה והטובה. משתתפים: דודו פישר, גבי ברלין, אמיתי להב, רחלי הורביץ, עדי חייט ויוני אילת. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261219143100 +0000" stop="20261219155600 +0000">
-  <title>הוקרה לאהובה עוזרי ודקלון</title>
-  <desc>מופע מחווה לאהובה עוזרי ז"ל ולחתן פרס ישראל דקלון, ולציון מאה שנים להצטרפותה של שכונת "כרם התימנים" לתל-אביב. משתתפים: סגיב כהן, יאיר צברי, ספיר סבן, אביבה אבידן, ישי לוי. מנחה: גלית גיאת. כ' עב'.</desc>
+</programme><programme channel="TVTeamHotSenior.il" start="20261215154600 +0000" stop="20261215162100 +0000">
+  <title>זמן פיוט - צפת: רוח ומיסטיקה</title>
+  <desc>עומר בן רובי משוחח עם כלת פרס ישראל פרופ' חביבה פדיה, ד"ר הרב מאיר ניזרי, פרופסור מאיר בוזגלו, והפייטנית שיר יפרח, על צפת של המאה ה-16, העיירה הגלילית שהפכה לבירת הרוח והמיסטיקה של העם היהודי. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261219155600 +0000" stop="20261219173000 +0000">
-  <title>שירת רבים - יאיר רוזנבלום</title>
-  <desc>שירת רבים הוא החגיגה השנתית של אמני השירה בציבור, בהשתתפות בכירי אמני השירה בציבור אשר שרים משיריהם של טובי היוצרים, משוררים ומלחינים, יחד עם הקהל. הפעם, האירוע מוקדש למלחין והמעבד יאיר רוזנבלום.</desc>
+</programme><programme channel="TVTeamHotSenior.il" start="20261215162100 +0000" stop="20261215175500 +0000">
+  <title>הטרובדורים - היו לילות היו כלניות</title>
+  <desc>ימי זמר בתיאטרון חולון במופע געגועים לטרובדורים הגדולים: אלתרמן, אורלנד, וילנסקי וזעירא. מירי מסיקה, אילנית, רבקה זהר, קרן הדר, ששי קשת ואלי גורנשטיין. מנחה ושרה: גלית גיאת. עורכת: נעמי אטיאס. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261219173000 +0000" stop="20261219185000 +0000">
-  <title>קרנבל בנח"ל - חוגגים ללאה נאור</title>
-  <desc>ימי זמר בתיאטרון חולון במופע מחווה מרגש ללאה נאור, סופרת, פזמונאית, מתרגמת ותסריטאית. עם אסנת פז, דלית כהנא, לירון לב, נתן סלור, ציפי זרנקין. ניהול מוסיקלי, שירה ופסנתר: גילה חסיד. מנחה: יורם רותם.</desc>
+</programme><programme channel="TVTeamHotSenior.il" start="20261215175500 +0000" stop="20261215200000 +0000">
+  <title>דפנה דקל - 40 שנות יצירה</title>
+  <desc>דפנה דקל מציינת 40 שנות יצירה במופע חגיגי ומרגש. עם להקת הנח"ל, רוני דלומי, דרור קרן, ענת עצמון, סיגל שחמון ועוד. בליווי סימפונט רעננה. עיבודים וניצוח : יהונתן פרלמן. במאי: אלון אופיר. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261219185000 +0000" stop="20261219200000 +0000">
-  <title>כי האדם עץ השדה</title>
-  <desc>ימי זמר בתיאטרון חולון במופע משירי נתן זך ז"ל בהובלת נורית גלרון. אורחות: ריקי גל ורז שמואלי. מנהלת אומנותית ומפיקה: נעמי אטיאס. כ' עב'.</desc>
+</programme><programme channel="TVTeamHotSenior.il" start="20261215200000 +0000" stop="20261215212000 +0000">
+  <title>סתם יום של חול - שמעון ישראלי</title>
+  <desc>ימי זמר בתיאטרון חולון חוגג 90 לשמעון ישראלי, שחקן, זמר, פזמונאי, מלחין, במאי ויוצר. משתתפים: מיקה קרני, משה בקר, ששי קשת ואלי גורנשטיין. ניהול אומנותי ועריכה: נעמי אטיאס. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261219200000 +0000" stop="20261219214200 +0000">
-  <title>מחווה לרמי דנוך וצלילי העוד</title>
-  <desc>בזוכרי ימים ימימה - מופע מחווה וחגיגה לציון 50 שנות יצירה של הזמר רמי דנוך, יליד שכונת התקווה, ולהקת צלילי העוד, אשר התקיים במרכז דוהל בתל אביב. מנחה: פרלה דנוך-צוקרל. כ' עב'.</desc>
-  <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261219214200 +0000" stop="20261219224500 +0000">
-  <title>אחד פלוס אחד - ג'קי לוי</title>
-  <desc>ג'קי לוי מרגש מצחיק וחודר ללב בשיחה פתוחה עם משה בקר. כ' עב'.</desc>
+</programme><programme channel="TVTeamHotSenior.il" start="20261215212000 +0000" stop="20261215233100 +0000">
+  <title>נעם סמל חוגג 80</title>
+  <desc>תיאטרון "הבימה" מציינים את יום הולדתו ה-80 של נעם סמל. ליא קניג, שלמה ארצי, ציפי שביט, סנדרה שדה, מיקי גבריאלוב, טוביה צפיר, מירי אלוני, ששי קשת, דודו פישר ועוד. הנחייה: אודיה קורן וטל מוסרי. כ' עב'.</desc>
   <category />
 </programme><programme channel="TVTeamHotSenior.il" start="20261219224500 +0000" stop="20261220002500 +0000">
   <title>געגועים ללוליק</title>
@@ -3855,22 +3635,6 @@
   <title>פסקול אישי - חנה גולדברג</title>
   <desc>שיחת יוצרים בין יואב גינאי והמשוררת והפזמונאית חנה גולדברג. מהילדות בחיפה בצל הורים ניצולי שואה, ועד למעמדה כפזמונאית מבוקשת. עורך ומנחה: יואב גינאי, מפיק: יעקב נווה, תחקיר: נאווה בודק אחירון. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261215141800 +0000" stop="20261215153800 +0000">
-  <title>עולם המשאלות - מדובב</title>
-  <desc>כשחייו של נער צעיר מתהפכים וחלומותיו מתנפצים, מופיע יצור מסתורי, מצחיק ושובב מעולם אחר. הם יוצאים למסע מלא הרפתקאות בין דמיון למציאות. דיבוב איתמר שטורך, קובי ליקורמן. בימוי ינס מולר (פינלנד, 2025). (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261215153800 +0000" stop="20261215170000 +0000">
-  <title>רקסי המלך - מדובב</title>
-  <desc>אנימציה. רקס, כלבה האהוב של מלכת אנגליה, הולך לאיבוד מחוץ לארמון. עד מהרה מוצא את עצמו במועדון קרב לכלבים, ויוצא למצוא את דרכו חזרה הביתה. דיבוב גילן שחף. בימוי בן סטסן, וינסנט קסטלוט (בלגיה, 2019). (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261215170000 +0000" stop="20261215182100 +0000">
-  <title>אוגי והמקקים - מדובב</title>
-  <desc>מבוסס על סדרת האנימציה המצליחה. אוגי, חתול שמן, עצלן וכחול, חי בבית פרטי יחד עם 3 מקקים מפותחים ג'ואי, דידי ומארקי, ששמו לעצמם למטרה לשבש את חייו השקטים של אוגי. בימוי אוליבר ז'אן-מארי (צרפת, 2013). (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261215182100 +0000" stop="20261215222100 +0000">
-  <title>שידורינו יתחדשו בקרוב</title>
-  <desc>שידורינו יתחדשו בקרוב.</desc>
-  <category />
 </programme><programme channel="TVTeamHotCinemaFamily.il" start="20261215222100 +0000" stop="20261216022100 +0000">
   <title>שידורינו יתחדשו בקרוב</title>
   <desc>שידורינו יתחדשו בקרוב.</desc>
@@ -4171,29 +3935,25 @@
   <title>100% זאב - מדובב</title>
   <desc>אנימציה. כאשר פרדי, יורש עצר של משפחת אנשי זאב, אמור להפוך בפעם הראשונה לזאב, הוא מופתע שהופך במקום לפודל. כעת עליו להוכיח שהוא אכן זאב. קולות יובל חופי, יעל יקל. בימוי אלכס סטדרמן (אוסטרליה, 2020). (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261215134900 +0000" stop="20261215154600 +0000">
-  <title>הטיש הגדול בג'יפסי</title>
-  <desc>משה להב - "הטיש הגדול" מגיע לג'יפסי שילת עם מופע של שירה משותפת עם מיטב השירים של ארץ ישראל הישנה והטובה. משתתפים: דודו פישר, גבי ברלין, אמיתי להב, רחלי הורביץ, עדי חייט ויוני אילת. כ' עב'.</desc>
+</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219131100 +0000" stop="20261219144000 +0000">
+  <title>טרולים - מדובב</title>
+  <desc>אנימציה. לאחר שהברגנים פולשים לעיר הטרולים, פופי, הטרולית הכי שמחה שאי פעם נולדה, ובראנץ' הזעפן יוצאים למסע להציל את חבריהם. דיבוב עינת אזולאי, לירון לב. בימוי וולט דורן ומייק מיטשל (ארה''ב, 2016). (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261215154600 +0000" stop="20261215162100 +0000">
-  <title>זמן פיוט - צפת: רוח ומיסטיקה</title>
-  <desc>עומר בן רובי משוחח עם כלת פרס ישראל פרופ' חביבה פדיה, ד"ר הרב מאיר ניזרי, פרופסור מאיר בוזגלו, והפייטנית שיר יפרח, על צפת של המאה ה-16, העיירה הגלילית שהפכה לבירת הרוח והמיסטיקה של העם היהודי. כ' עב'.</desc>
+</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219144000 +0000" stop="20261219161300 +0000">
+  <title>לאסי שובי הביתה - מדובב</title>
+  <desc>הרפתקאות. לאחר שאביו מאבד את עבודתו, פלוריאן נאלץ להיפרד מלאסי כלבתו האהובה. לאסי עוברת לבית אחר שם לא מטופלת כראוי, ובורחת כדי לחזור לפלוריאן. קולות גיא גולדברג. בימוי הנו אולדרדיסן (גרמניה, 2020) (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261215162100 +0000" stop="20261215175500 +0000">
-  <title>הטרובדורים - היו לילות היו כלניות</title>
-  <desc>ימי זמר בתיאטרון חולון במופע געגועים לטרובדורים הגדולים: אלתרמן, אורלנד, וילנסקי וזעירא. מירי מסיקה, אילנית, רבקה זהר, קרן הדר, ששי קשת ואלי גורנשטיין. מנחה ושרה: גלית גיאת. עורכת: נעמי אטיאס. כ' עב'.</desc>
+</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219161300 +0000" stop="20261219172800 +0000">
+  <title>הנסיכה איימי - מדובב</title>
+  <desc>אנימציה. חייה המושלמים של הנסיכה איימי נמצאים בסכנה, כאשר הדודנית הקנאית שלה מגיעה לביקור ומנסה להרוס את סיכוייה להפוך לנסיכה באופן רשמי. דיבוב מאיה לבני, מיה אלון. בימוי פייט דה רייקר (גרמניה 2019) (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261215175500 +0000" stop="20261215200000 +0000">
-  <title>דפנה דקל - 40 שנות יצירה</title>
-  <desc>דפנה דקל מציינת 40 שנות יצירה במופע חגיגי ומרגש. עם להקת הנח"ל, רוני דלומי, דרור קרן, ענת עצמון, סיגל שחמון ועוד. בליווי סימפונט רעננה. עיבודים וניצוח : יהונתן פרלמן. במאי: אלון אופיר. כ' עב'.</desc>
+</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219172800 +0000" stop="20261219185600 +0000">
+  <title>קונג פו פנדה - מדובב</title>
+  <desc>ילדים. בסין חי דוב הפנדה העצלן בעולם. הוא עובד במסעדה וחולם על קונג פו. יום אחד הגורל הופך אותו ללוחם, וכעת עליו להילחם בנמר שלג אימתני. דיבובדביר בנדק. בימויג'ון סטיבנסון ומארק אוסבורן (ארה''ב 2008) (שח)</desc>
   <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261215200000 +0000" stop="20261215212000 +0000">
-  <title>סתם יום של חול - שמעון ישראלי</title>
-  <desc>ימי זמר בתיאטרון חולון חוגג 90 לשמעון ישראלי, שחקן, זמר, פזמונאי, מלחין, במאי ויוצר. משתתפים: מיקה קרני, משה בקר, ששי קשת ואלי גורנשטיין. ניהול אומנותי ועריכה: נעמי אטיאס. כ' עב'.</desc>
-  <category />
-</programme><programme channel="TVTeamHotSenior.il" start="20261215212000 +0000" stop="20261215233100 +0000">
-  <title>נעם סמל חוגג 80</title>
-  <desc>תיאטרון "הבימה" מציינים את יום הולדתו ה-80 של נעם סמל. ליא קניג, שלמה ארצי, ציפי שביט, סנדרה שדה, מיקי גבריאלוב, טוביה צפיר, מירי אלוני, ששי קשת, דודו פישר ועוד. הנחייה: אודיה קורן וטל מוסרי. כ' עב'.</desc>
+</programme><programme channel="TVTeamHotCinemaFamily.il" start="20261219185600 +0000" stop="20261219225600 +0000">
+  <title>שידורינו יתחדשו בקרוב</title>
+  <desc>שידורינו יתחדשו בקרוב.</desc>
   <category />
 </programme><programme channel="TVTeamHotSenior.il" start="20261215233100 +0000" stop="20261216000500 +0000">
   <title>זמן פיוט - צפת: רוח ומיסטיקה</title>
@@ -4467,37 +4227,33 @@
   <title>הפרח בגני: משיריו של זוהר ארגוב</title>
   <desc>משיריו היפים של זוהר ארגוב במסגרת המופע "שירים הם חברים". משתתפים: להקת פרחי ירושלים, רון שובל, דן שפירא, ליבי פנקר, מתן לוי, מיכל מלאכי, אור כהן. מנחה: יורם רותם. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215140000 +0000" stop="20261215150000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamHotSenior.il" start="20261219130800 +0000" stop="20261219143100 +0000">
+  <title>שרים אסתר שמיר</title>
+  <desc>ערב הוקרה למוסיקאית, הזמרת והיוצרת אסתר שמיר מחלוצות הרוק הישראלי. משתתפים: מוני ארנון, דוד דאור, דפנה דקל, סי היימן, עדי כהן, גלי עטרי, מיקה קרני, דני רובס, אסתר ואפרים שמיר. מנחה: יואב גינאי. כ' עב'</desc>
   <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215150000 +0000" stop="20261215160000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamHotSenior.il" start="20261219143100 +0000" stop="20261219155600 +0000">
+  <title>הוקרה לאהובה עוזרי ודקלון</title>
+  <desc>מופע מחווה לאהובה עוזרי ז"ל ולחתן פרס ישראל דקלון, ולציון מאה שנים להצטרפותה של שכונת "כרם התימנים" לתל-אביב. משתתפים: סגיב כהן, יאיר צברי, ספיר סבן, אביבה אבידן, ישי לוי. מנחה: גלית גיאת. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215160000 +0000" stop="20261215170000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamHotSenior.il" start="20261219155600 +0000" stop="20261219173000 +0000">
+  <title>שירת רבים - יאיר רוזנבלום</title>
+  <desc>שירת רבים הוא החגיגה השנתית של אמני השירה בציבור, בהשתתפות בכירי אמני השירה בציבור אשר שרים משיריהם של טובי היוצרים, משוררים ומלחינים, יחד עם הקהל. הפעם, האירוע מוקדש למלחין והמעבד יאיר רוזנבלום.</desc>
   <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215170000 +0000" stop="20261215180000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamHotSenior.il" start="20261219173000 +0000" stop="20261219185000 +0000">
+  <title>קרנבל בנח"ל - חוגגים ללאה נאור</title>
+  <desc>ימי זמר בתיאטרון חולון במופע מחווה מרגש ללאה נאור, סופרת, פזמונאית, מתרגמת ותסריטאית. עם אסנת פז, דלית כהנא, לירון לב, נתן סלור, ציפי זרנקין. ניהול מוסיקלי, שירה ופסנתר: גילה חסיד. מנחה: יורם רותם.</desc>
   <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215180000 +0000" stop="20261215190000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamHotSenior.il" start="20261219185000 +0000" stop="20261219200000 +0000">
+  <title>כי האדם עץ השדה</title>
+  <desc>ימי זמר בתיאטרון חולון במופע משירי נתן זך ז"ל בהובלת נורית גלרון. אורחות: ריקי גל ורז שמואלי. מנהלת אומנותית ומפיקה: נעמי אטיאס. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215190000 +0000" stop="20261215200000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamHotSenior.il" start="20261219200000 +0000" stop="20261219214200 +0000">
+  <title>מחווה לרמי דנוך וצלילי העוד</title>
+  <desc>בזוכרי ימים ימימה - מופע מחווה וחגיגה לציון 50 שנות יצירה של הזמר רמי דנוך, יליד שכונת התקווה, ולהקת צלילי העוד, אשר התקיים במרכז דוהל בתל אביב. מנחה: פרלה דנוך-צוקרל. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215200000 +0000" stop="20261215210000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
-  <category />
-</programme><programme channel="TVTeamArutzHagiborim.il" start="20261215210000 +0000" stop="20261215220000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamHotSenior.il" start="20261219214200 +0000" stop="20261219224500 +0000">
+  <title>אחד פלוס אחד - ג'קי לוי</title>
+  <desc>ג'קי לוי מרגש מצחיק וחודר ללב בשיחה פתוחה עם משה בקר. כ' עב'.</desc>
   <category />
 </programme><programme channel="TVTeamArutzHagiborim.il" start="20261215220000 +0000" stop="20261215230000 +0000">
   <title>אין לוח שידורים</title>
@@ -4851,97 +4607,37 @@
   <title>אין לוח שידורים</title>
   <desc />
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215132000 +0000" stop="20261215133500 +0000">
-  <title>הרפתקאות קארלי - 8. איש הזאב מופיע</title>
-  <desc>בובי חושש שאיש הזאב יאכל אותם ומנסה לברוח אבל קארלי משכנעת אותו שהם זקוקים לאיש הזאב כדי למצוא את טוני וזאג. הם מניחים מלכודות, שומרים על מרחק, אבל כוונותיו של איש הזאב מפתיעות אותם.</desc>
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261219140000 +0000" stop="20261219150000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215133500 +0000" stop="20261215140000 +0000">
-  <title>מועדון ווינX הקסם חוזר</title>
-  <desc>ההורים של בלום עדיין נעדרים, הווינקס והמומחים יוצאים למשימת חילוץ אל המגדל המעונן. דמיאן עומד בפני בחירה קשה - האם לעזור לבלום או להמשיך לציית לוקסיוס? (שח)</desc>
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261219150000 +0000" stop="20261219160000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215140000 +0000" stop="20261215141000 +0000">
-  <title>פרפר שחור</title>
-  <desc>גמה מתקשה עם קסם היער שלה, ואליס מרוסקת אחרי שמתיחה אכזרית שמריה עשתה עם המוזיקה שלה יוצאת משליטה. (שח)</desc>
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261219160000 +0000" stop="20261219170000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215141000 +0000" stop="20261215144000 +0000">
-  <title>הפיג'מות 4</title>
-  <desc>77. צמחוני נגד מנדלבאום, ג' העימות בין גרי לצמחוני ממשיך, והיום צמחוני הוא ראש מחלקת הגבייה בעירייה. רק המשטרה תעזור לגרי במלחמתו בבירוקרטיה המנוולת. עם ניר רון. שבת אחה''צ ליווי שפת הסימנים. כ' עב. (שח)</desc>
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261219170000 +0000" stop="20261219180000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215144000 +0000" stop="20261215150500 +0000">
-  <title>גאליס 3</title>
-  <desc>דרמה. פרק 94 ברק מאושר מהגעתה של דני לעיר האבודה בזמן שליעם שבור מהמידע שגילה על נטלי. יולי מציעה לליעם דרך ערמומית לגלות את האמת. יונתן מיואש מכך שלא מוצא דרך להיכנס לעיר האבודה. כ' עב. (שח)</desc>
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261219180000 +0000" stop="20261219190000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215150500 +0000" stop="20261215152500 +0000">
-  <title>פוקימון מסעות מאסטר</title>
-  <desc>הבקשה של גו להתקבל לצוות המחקר של פרויקט מיו אושרה! הוא ואש נוסעים אל הר קורונט במחוז סינו, שם חברת פרויקט מיו, דאניקה, מסבירה מה המשימה הראשונה של גו... לתפוס אלולאן נאינטיילס שתקועה על ההר! (שח)</desc>
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261219190000 +0000" stop="20261219200000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215152500 +0000" stop="20261215155000 +0000">
-  <title>אינאזומה 11</title>
-  <desc>מצויר. 43. חדשות לא צפויות מגיעות, ומארק שומע שעוד מחברת של סבא שלו נמצאת בפוקוקה, שם מארק פוגש בחבר הותיק של סבא שלו, שמספר לו סיפורים מעניינים על הסבא, ונותן לו מחברת ששמר עליה כל השנים האלה. ד' עב. (שח)</desc>
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261219200000 +0000" stop="20261219210000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215155000 +0000" stop="20261215160000 +0000">
-  <title>קפטן ג'ים - 38. איך הכל התחיל</title>
-  <desc>הצוללת נפרצת על היום הראשון של ג'ים בתור קפטן. זה היום הראשון של ג'ים בתור הקפטן של הצוללת, וכבר היא נפרצה על ידי יצור ים מסתורי. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215160000 +0000" stop="20261215162500 +0000">
-  <title>מועדון ווינX הקסם חוזר</title>
-  <desc>ההורים של בלום עדיין נעדרים, הווינקס והמומחים יוצאים למשימת חילוץ אל המגדל המעונן. דמיאן עומד בפני בחירה קשה - האם לעזור לבלום או להמשיך לציית לוקסיוס? (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215162500 +0000" stop="20261215165000 +0000">
-  <title>מיה ואני 4</title>
-  <desc>ילדים. 23. לילה זוהר וקוצני. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215165000 +0000" stop="20261215170500 +0000">
-  <title>הרפתקאות קארלי - 8. איש הזאב מופיע</title>
-  <desc>בובי חושש שאיש הזאב יאכל אותם ומנסה לברוח אבל קארלי משכנעת אותו שהם זקוקים לאיש הזאב כדי למצוא את טוני וזאג. הם מניחים מלכודות, שומרים על מרחק, אבל כוונותיו של איש הזאב מפתיעות אותם. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215170500 +0000" stop="20261215172500 +0000">
-  <title>אינאזומה 11 גו אבני כרונו</title>
-  <desc>מצויר. תיכון ריימון והחברים החדשים מהעבר, מתאמנים קשה, אחרי שקיבלו אישור מנובונאגה להילחם בשמו, כדי לנצח את ביתא והשחקנים שלה, שמנסים להרוס את הכדורגל. ד' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215172500 +0000" stop="20261215174500 +0000">
-  <title>פוקימון 21 שמש וירח - הרפתקאות אולטרה</title>
-  <desc>אולטרה ביסט נוסף הגיע אל אלולה. שומרי אולטרה יוצאים למשימה ונתקלים שוב בואירן. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215174500 +0000" stop="20261215180000 +0000">
-  <title>קפטן ג'ים - 38. איך הכל התחיל</title>
-  <desc>הצוללת נפרצת על היום הראשון של ג'ים בתור קפטן. זה היום הראשון של ג'ים בתור הקפטן של הצוללת, וכבר היא נפרצה על ידי יצור ים מסתורי. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215180000 +0000" stop="20261215182500 +0000">
-  <title>גאליס 2</title>
-  <desc>דרמה. פרק 75 יונתן שבור מהגילוי ודני מנסה לעודד אותו, בעוד ארי מתכנן משימה סודית לכלל החניכים. יולי וליעם מגלים מידע חדש על התמונה המסתורית בזמן שעדי קובעת עם עילי שיעור ראשון. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215182500 +0000" stop="20261215185500 +0000">
-  <title>גאליס 2</title>
-  <desc>דרמה. פרק 76 יולי וליעם מתעמתים עם נינה שמכחישה כל קשר לתמונה. אלכס ממשיך לחרחר את הריב אך חושש שהעניין הפך לגדול מידי. יונתן עומד לצידה של נינה ורב עם ליעם. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215185500 +0000" stop="20261215191500 +0000">
-  <title>אלישע 2 - 23. מיצ''ב כפית</title>
-  <desc>ילדים. 23. מיצ''ב כפית אלישע ניצב מול אחד האתגרים הגדולים של השנה - מבחן המיצ''ב. אם ייכשל, יעוף מבית הספר ויפסיד את הירושה. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215191500 +0000" stop="20261215194000 +0000">
-  <title>אלישע 2</title>
-  <desc>ילדים. 24. הגיבור שלי אלישע ושון עושים עבודה על הגיבור שלהם, ולא מצליחים להגיע להסכמה מה זה גיבור אמיתי. לבית הספר מגיע תלמיד יפני, ורומי ותמר נאבקות על תשומת הלב שלו. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215194000 +0000" stop="20261215200500 +0000">
-  <title>האי 2</title>
-  <desc>עונה חדשה! 64. אדם חופשי העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה מטורפת המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215200500 +0000" stop="20261215203500 +0000">
-  <title>האי 2</title>
-  <desc>עונה חדשה! 65. אזרחית מודאגת העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215203500 +0000" stop="20261215210000 +0000">
-  <title>או בוי</title>
-  <desc>תום מציע לאסי להתגבר על הפחד ולהצטרף אליו לשיעור טיס עם אבא שלו. גפן מזמינה את עלמה לשיחה. תום מתוודה בפני אביו על רגשותיו לעלמה. אסי עובר מבחן אומץ. גפן מכריחה את בן לבצע שיחת טלפון. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215210000 +0000" stop="20261215213000 +0000">
-  <title>או בוי</title>
-  <desc>תום הזועם מחפש את בן. עלמה כועסת על עדן וזהר. סנדי מחליטה לקחת את הבנות לנקות את הראש מחוץ לעיר. אסי מציע לבנים לערוך ביקור נוסף אצל מגדת העתידות מג'דרה. עלמה רוצה לשכוח את תום. (שח)</desc>
-  <category />
-</programme><programme channel="TVTeamHotBuzz.il" start="20261215213000 +0000" stop="20261215215500 +0000">
-  <title>הפיג'מות 4</title>
-  <desc>קומי. 86. חלליות או לא להיות אילן וימית יוצאים לצלם מפורסמים. נתן ונג'י יוצאים לטורניר שש-בש וגרי לא מנסה להתחמק משפרה, הוא באמת נחטף על ידי חייזרים. עם עמוס שוב. כ' עב. (שח)</desc>
+</programme><programme channel="TVTeamArutzHagiborim.il" start="20261219210000 +0000" stop="20261219220000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
   <category />
 </programme><programme channel="TVTeamHotBuzz.il" start="20261215215500 +0000" stop="20261215222000 +0000">
   <title>הפיג'מות 4</title>
@@ -6039,29 +5735,105 @@
   <title>פוקימון אופקים 3</title>
   <desc>ליקו וחבריה חייבים למצוא דרך להלחם בליבת הלאקוויום שהולכת ומתחזקת. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215143300 +0000" stop="20261215164100 +0000">
-  <title>מבצע יונתן</title>
-  <desc>דרמת פעולה שהייתה מועמדת לאוסקר. הסיפור המיתולוגי על שחרור חטופי מטוס "אייר פראנס", שנחטף על-ידי אנשי אש"ף והונחת באנטבה. עם: אסי דיין, יהורם גאון. בימוי: מנחם גולן (ישראל, 1977). כ' עב'.</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219130500 +0000" stop="20261219133000 +0000">
+  <title>פוקימון אופקים 3</title>
+  <desc>חברי בולמי הוולט העולים מתמודדים מול ספינל וליבת הלאקוויום בקרב סופי. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215164100 +0000" stop="20261215171300 +0000">
-  <title>שובר קופות 2026 - פרק 3</title>
-  <desc>המגזין שסוקר את כל מה שמתרחש עכשיו בעולם הקולנוע הישראלי. סרטים חדשים, בכורות נוצצות מפגשים מרתקים עם השחקנים והבמאים החמים. כ' עב'.</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219133000 +0000" stop="20261219134500 +0000">
+  <title>הרפתקאות קארלי - 8. איש הזאב מופיע</title>
+  <desc>בובי חושש שאיש הזאב יאכל אותם ומנסה לברוח אבל קארלי משכנעת אותו שהם זקוקים לאיש הזאב כדי למצוא את טוני וזאג. הם מניחים מלכודות, שומרים על מרחק, אבל כוונותיו של איש הזאב מפתיעות אותם. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215171300 +0000" stop="20261215184500 +0000">
-  <title>פלאפל אטומי</title>
-  <desc>שתי נערות מתבגרות מעיירות כור בישראל ואיראן, קושרות קשר חברותי דרך האינטרנט ויוצאות לקרב טכנולוגי במטרה למנוע שואה גרעינית. עם: מלי לוי, שי אביבי. בימוי: דרור שאול, 2015 כ' עב'.</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219134500 +0000" stop="20261219135500 +0000">
+  <title>הרפתקאות קארלי</title>
+  <desc>הגור הקטן מספר לקארלי ובובי איך הוא השתנה לראשונה, וחושף שפגש את זאג. שלושתם מחליטים להמשיך במסע שלהם יחד. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215184500 +0000" stop="20261215190900 +0000">
-  <title>מאחורי הקלעים - הבדחן</title>
-  <desc>הצצה אל מאחורי הקלעים של הסרט הבדחן, הכוללת ראיונות עם היוצרים והשחקנים, רגעים מסט הצילומים וסיפורים על תהליך היצירה. מביקורו בפסטיבל טרייבקה ועד לשיתוף הפעולה בין הבמאי גידי דר לשחקן שולי רנד.</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219135500 +0000" stop="20261219141000 +0000">
+  <title>הרפתקאות קארלי</title>
+  <desc>השלישייה החדשה אוספת אספקה למסע הארוך שעומד בפניהם. קארלי חושדת שדילן רודף אחרי אבא שלה ובובי שולח את מורגן לרגל אחריו. (שח)</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215190900 +0000" stop="20261215204600 +0000">
-  <title>אהבה קולומביאנית</title>
-  <desc>טלי זורקת את אורי מהבית. הוא מבין שהוא עומד לאבד את אהבת חייו ומציע לה נישואין. עם: מילי אביטל, אסי כהן, עינת ויצמן, מריאנו אידלמן, ניר לוי. בימוי: שי כנות ורשף לוי, 2004 כ' עב'. ש.ח.</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219141000 +0000" stop="20261219143500 +0000">
+  <title>מועדון ווינX הקסם חוזר</title>
+  <desc>ההורים של בלום עדיין נעדרים, הווינקס והמומחים יוצאים למשימת חילוץ אל המגדל המעונן. דמיאן עומד בפני בחירה קשה - האם לעזור לבלום או להמשיך לציית לוקסיוס? (שח)</desc>
   <category />
-</programme><programme channel="TVTeamCellcomIsrael.il" start="20261215204600 +0000" stop="20261215222100 +0000">
-  <title>ליידי טיטי</title>
-  <desc>וורקו הוא מוזיקאי כושל בן 27 ממוצא אתיופי שמסתבך עם השוק האפור. הוא בורח אל בית שמש בה גדל, ומוצא עבודה במתנ"ס הקהילתי בתור בחורה חצופה העונה לשם טיטי. עם:צביקה היזקיאס. בימוי:אסתי עלמו וקסלר, כ' עב'.</desc>
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219143500 +0000" stop="20261219150000 +0000">
+  <title>מועדון ווינX הקסם חוזר</title>
+  <desc>חומת האש של טקנה, החלק באישיות שלה שגורם לה לא להרגיש רגשות, נפגע במהלך אימון במזרקה האדומה. היא, הווינקס והמומחים יוצאים לכוכב הבית שלה, זנית', כדי לתקן את חומת האש שלה. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219150000 +0000" stop="20261219152000 +0000">
+  <title>מועדון ווינX הקסם חוזר</title>
+  <desc>בלום ממשיכה באימונים שלה עם המנהלת פרגונדה על מנת להתחזק ולהילחם בוקסיוס, אלא שוקסיוס מטיל מצור על אלפיה בעזרת כוחות אפלים שמוציאים את האופל מלבו של כל מי שמושפע ממנו. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219152000 +0000" stop="20261219153500 +0000">
+  <title>קפטן ג'ים - 38. איך הכל התחיל</title>
+  <desc>הצוללת נפרצת על היום הראשון של ג'ים בתור קפטן. זה היום הראשון של ג'ים בתור הקפטן של הצוללת, וכבר היא נפרצה על ידי יצור ים מסתורי. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219153500 +0000" stop="20261219154500 +0000">
+  <title>קפטן ג'ים</title>
+  <desc>ג'ים שולח את עצמו בדואר כדי להגיע לווגאס. ג'ים יוצא למשימת גישוש בווגאס, ושולח את עצמו בדואר בתוך חבילה. אבל המקום אליו הגיע לא דומה למה שחלם איך הוא יבשר את הדיווח לצוות בלי לשבור את ליבם? (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219154500 +0000" stop="20261219155500 +0000">
+  <title>קפטן ג'ים</title>
+  <desc>הצוות כולו נהיה מטומטם בבת אחת. מה הסיבה לכך? נראה שהצוות כולו נעשה טיפש בבת אחת. ג'ים וביאנקה חייבים למצוא מהר את הסיבה לטמטום הכללי הזה, בין השאר בגלל שגם הם מתחילים להתנהג מוזר. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219155500 +0000" stop="20261219161500 +0000">
+  <title>פוקימון 21 שמש וירח - הרפתקאות אולטרה</title>
+  <desc>אולטרה ביסט נוסף הגיע אל אלולה. שומרי אולטרה יוצאים למשימה ונתקלים שוב בואירן. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219161500 +0000" stop="20261219164000 +0000">
+  <title>פוקימון 21 שמש וירח - הרפתקאות אולטרה</title>
+  <desc>שומרי אולטרה יוצאים אל אתר הנופש חלום הפוקמונים, יחד עם פוקמוני הרכיבה שעזרו להם הרבה במשימות שלהם, כדי לתת להם לנוח. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219164000 +0000" stop="20261219170000 +0000">
+  <title>פוקימון 21 שמש וירח - הרפתקאות אולטרה</title>
+  <desc>כל המבוגרים באלולה מתנהגים מוזר. שומרי אולטרה יוצאים לחקור את העניין. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219170000 +0000" stop="20261219172000 +0000">
+  <title>אינאזומה 11</title>
+  <desc>מצויר. 43. חדשות לא צפויות מגיעות, ומארק שומע שעוד מחברת של סבא שלו נמצאת בפוקוקה, שם מארק פוגש בחבר הותיק של סבא שלו, שמספר לו סיפורים מעניינים על הסבא, ונותן לו מחברת ששמר עליה כל השנים האלה. ד' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219172000 +0000" stop="20261219174000 +0000">
+  <title>אינאזומה 11</title>
+  <desc>מצויר. 44. משחק ידידותי נערך בין ריימון ובין קבוצת פוקסשור, והופך בעצם למשחק בין שני השוערים. גם מארק וגם דארן משוויצים במהלכים שלהם, ומנסים ללמוד מהלכים חדשים בזמן שסערה מתקרבת אליהם. ד' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219174000 +0000" stop="20261219180500 +0000">
+  <title>אינאזומה 11</title>
+  <desc>ממש ברגע שבו ריימון מרגישים בטוחים בעצמם, הם מקבלים קריאת השכמה כשהם חוטפים סטירה רצינית מקסביאר וקבוצת ג'נסיס שלו. הם מפסידים במשחק, והכי גרוע, הקבוצה עלולה להפסיד עוד משהו חוץ מהקרב על הכדור. ד' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219180500 +0000" stop="20261219183000 +0000">
+  <title>גאליס 2</title>
+  <desc>דרמה. פרק 83 יולי וליעם מתקשרים לשרון כדי לבשר לה שרועי עומד מאחורי התמונה המפלילה. בזמן שאלכס מקבל שיחת טלפון לא נעימה מאביו. משימת הגביעים בין הצוותים יוצאת לדרך. כ' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219183000 +0000" stop="20261219185500 +0000">
+  <title>גאליס 2</title>
+  <desc>פרק 84 יונתן מתלבט האם לשתף את דני במידע החדש שגילה, בזמן שנטלי מתייעצת עם עיליי איך להתקדם בתכנית. אלכס מקבל שיחה לא נעימה מאביו בזמן שעדי מנסה להבין את ההתנהגות המוזרה של דורי בקשר לדפני. כ' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219185500 +0000" stop="20261219192000 +0000">
+  <title>אלישע 2</title>
+  <desc>31. עדי רץ למועצת תלמידים אלישע מנדב את עדי לרוץ לראש מועצת תלמידים כדי לעזור לו להתקרב לתמר. המרוץ לנשיאות מול רומי ושון שון, מוציא את עדי מדעתו ואלישע לא חושש שהוא ייצר מפלצת שיצאה משליטה. כ' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219192000 +0000" stop="20261219194500 +0000">
+  <title>אלישע 2 - 32. תנ''ך בפוקס</title>
+  <desc>ילדים. 32. תנ''ך בפוקס אלישע נדרש לשמור על זכאי הקטן, נציג בית הספר לחידון התנ''ך. כדור שפוגע בראשו של זכאי, גורם לו לאיבוד זיכרון ומכריח את אלישע להיות הנציג במקומו... הבעיה שאין לו מושג בתנ''ך. כ' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219194500 +0000" stop="20261219201000 +0000">
+  <title>האי 2</title>
+  <desc>מתח. 72. לגונה, ג' העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה מטורפת המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219201000 +0000" stop="20261219203500 +0000">
+  <title>האי 2</title>
+  <desc>מתח. 73. על חשבון הבית העונה השנייה של האי - מותחת יותר, מפתיעה יותר, משוגעת הרבה יותר. אל הגיבורים המוכרים מתווספות דמויות חדשות בהרפתקה מטורפת המתרחשת במקביל בכמה היסטוריות ובכמה תקופות. כ' עב. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219203500 +0000" stop="20261219210500 +0000">
+  <title>או בוי</title>
+  <desc>פרק סיום העונה הראשונה! תעשיית הבידור מגיעה לעשות כבוד לג'וני בוי במופע היחיד שלו. זוהר ועלמה נרגשות לקראת השיחות הגורליות עם ג'וני ותום. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219210500 +0000" stop="20261219214000 +0000">
+  <title>אובוי 2</title>
+  <desc>התגובות לגילוי לא מאחרות לבוא. ג?וני מקדיש שיר בהופעה. טל קוטלר מתלבטת מה לעשות. להקת אובוי מבלה במסיבה על ספינה. (שח)</desc>
+  <category />
+</programme><programme channel="TVTeamHotBuzz.il" start="20261219214000 +0000" stop="20261219220500 +0000">
+  <title>הפיג'מות 5</title>
+  <desc>קומי. 94. דיסאוריינטציה הפרק שבו חברי להקת הפיג'מות לא ילמדו אתכם איך באים ילדים לעולם או איך זוכים במיליון לירות שטרלינג. שחקנית אורחת הילה ערן. כ' עב. (שח)</desc>
   <category />
 </programme><programme channel="TVTeamCellcomIsrael.il" start="20261215222100 +0000" stop="20261215223800 +0000">
   <title>מאחורי הקלעים - פנתר כפול</title>
@@ -6351,37 +6123,41 @@
   <title>העולם מצחיק אז צוחקים - פרק 8</title>
   <desc>תכנית מערכונים ושירים של הגשש החיוור מכל שנות פעילותם. והפעם: המוסך, חלפון, פלפילו ומערכונים ושירים נוספים. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215140000 +0000" stop="20261215150000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219131600 +0000" stop="20261219134900 +0000">
+  <title>העולם מצחיק אז צוחקים - פרק 9</title>
+  <desc>תכנית מערכונים ושירים של הגשש החיוור מכל שנות פעילותם. והפעם: פסטיבל שירי דיכאון, מעוז כור ישועתי ומערכונים ושירים נוספים. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215150000 +0000" stop="20261215160000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219134900 +0000" stop="20261219151500 +0000">
+  <title>אבו אל בנאת</title>
+  <desc>שבתאי אלפנדרי, אב לתשע בנות, מייחל לבן. הוא נועץ במכשף לשם הסרת הקללה. הוא משיא את בתו הבכורה לעוזרו בתקווה שייוולד בן זכר במשפחה, אך נולדת עוד בת. עם: שייקה אופיר, מיכל בת אדם. בימוי: משה מזרחי. 1973</desc>
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215160000 +0000" stop="20261215170000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219151500 +0000" stop="20261219152900 +0000">
+  <title>מאחורי הקלעים - תמונות יפואיות 2</title>
+  <desc>אחרי הצלחת הסרט הראשון, הג'מעה של יפו חוזרת והיא באה לעשות בלאגן ושמח גם יחד! מאחורי הקלעים של הסרט "תמונות יפואיות 2" קבלו הצצה לסט הצילומים, ראיונות עם היוצרים וכמובן עם הג'מעה האהובה של יפו. כ' עב'</desc>
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215170000 +0000" stop="20261215180000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219152900 +0000" stop="20261219170600 +0000">
+  <title>ישמח חתני</title>
+  <desc>קהילה ירושלמית לווה המתפרקת בעקבות מפגש עם רב צעיר וכריזמטי. בעוד הגברים נסחפים אחריו, יוצאות הנשים למאבק על מקומן. עם: אוולין הגואל, אורנה בנאי, אביב אלוש. בימוי: אמיל בן שמעון, 2016. כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215180000 +0000" stop="20261215190000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219170600 +0000" stop="20261219184000 +0000">
+  <title>בחורים טובים</title>
+  <desc>כשמוטי ברנשטיין, עילוי הישיבה, מגיע לגיל הנכון מחפשים לו את השידוך הכי טוב בעולם החרדי. רק שהאישה שהוא רוצה לא מתאימה. עולמו מתערער והוא נאלץ לנקוט בצעד קיצוני כדי להצליח להתחתן. עם מאור שוויצר.</desc>
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215190000 +0000" stop="20261215200000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219184000 +0000" stop="20261219190400 +0000">
+  <title>מאחורי הקלעים - הבדחן</title>
+  <desc>הצצה אל מאחורי הקלעים של הסרט הבדחן, הכוללת ראיונות עם היוצרים והשחקנים, רגעים מסט הצילומים וסיפורים על תהליך היצירה. מביקורו בפסטיבל טרייבקה ועד לשיתוף הפעולה בין הבמאי גידי דר לשחקן שולי רנד.</desc>
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215200000 +0000" stop="20261215210000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219190400 +0000" stop="20261219202500 +0000">
+  <title>חתונה מנייר</title>
+  <desc>בעיירה מדברית קטנה, חגית, צעירה עם לקות שכלית קלה, עובדת במפעל וחלומה הגדול ביותר הוא להתחתן. עם: רועי אסף, מורן רוזנבלט, אסי לוי. בימוי: ניצן גלעדי, 2015 כ' עב'.</desc>
   <category />
-</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215210000 +0000" stop="20261215220000 +0000">
-  <title>אין לוח שידורים</title>
-  <desc />
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219202500 +0000" stop="20261219204200 +0000">
+  <title>מאחורי הקלעים - פנתר כפול</title>
+  <desc>הצצה בלעדית לראיונות עם היוצרים והשחקנים של הסרט "פנתר כפול" - דרמת פשע המבוססת על סיפור אמיתי, והמחאה החברתית שטלטלה את מדינת ישראל בשנות ה-70 ושינתה את פניה לעד.</desc>
+  <category />
+</programme><programme channel="TVTeamCellcomIsrael.il" start="20261219204200 +0000" stop="20261219222900 +0000">
+  <title>7 ברכות</title>
+  <desc>מארי היתה בת שנתיים כשאמה ברוכת הילדים נתנה אותה לאחותה העקרה, מנהג נפוץ באותם ימים במרוקו. ארבעים שנה מאוחר יותר, בישראל של שנות ה-90, מארי שבה מצרפת אחרי נתק ארוך כדי להתחתן עם בחיר ליבה, מובלת לחופ</desc>
   <category />
 </programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261215220000 +0000" stop="20261215230000 +0000">
   <title>אין לוח שידורים</title>
@@ -6732,6 +6508,38 @@
   <desc />
   <category />
 </programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261219130000 +0000" stop="20261219140000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
+  <category />
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261219140000 +0000" stop="20261219150000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
+  <category />
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261219150000 +0000" stop="20261219160000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
+  <category />
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261219160000 +0000" stop="20261219170000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
+  <category />
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261219170000 +0000" stop="20261219180000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
+  <category />
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261219180000 +0000" stop="20261219190000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
+  <category />
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261219190000 +0000" stop="20261219200000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
+  <category />
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261219200000 +0000" stop="20261219210000 +0000">
+  <title>אין לוח שידורים</title>
+  <desc />
+  <category />
+</programme><programme channel="TVTeamArutzPeshaAmiti.il" start="20261219210000 +0000" stop="20261219220000 +0000">
   <title>אין לוח שידורים</title>
   <desc />
   <category />
